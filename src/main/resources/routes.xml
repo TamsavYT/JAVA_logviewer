@@ -1,0 +1,51 @@
+<routes>
+
+<route id="login"
+       path="/login"
+       httpMethod="POST"
+       class="com.App.Login"
+       handler="Signin"
+       active="true"/>
+
+<route id="register"
+       path="/register"
+       httpMethod="POST"
+       class="com.App.Register"
+       handler="Signup"
+       active="true"/>
+
+<route id="logout"
+       path="/logout"
+       httpMethod="POST"
+       class="com.App.Logout"
+       handler="Signout"
+       active="true"/>
+
+<route id="sessioncheck"
+       path="/sessioncheck"
+       httpMethod="GET"
+       class="com.App.SessionCheck"
+       handler="Check"
+       active="true"/>
+
+<route id="download"
+       path="/download"
+       httpMethod="GET"
+       class="com.App.Downloader"
+       handler="downloadLogs"
+       active="true"/>
+
+<route id="upload"
+       path="/upload"
+       httpMethod="POST"
+       class="com.App.Uploader"
+       handler="uploadLogs"
+       active="true"/>
+
+<route id="search"
+       path="/search"
+       httpMethod="POST"
+       class="com.App.Searcher"
+       handler="search"
+       active="true"/>
+</routes>

@@ -1,0 +1,32 @@
+<validationRules>
+    <endpoint path="/login">
+        <method>POST</method>
+        <param name="username" type="string" required="true" minlength="3" maxlength="20" regex="^[a-zA-Z][a-zA-Z0-9_]{3,20}$"/>
+        <param name="password" type="string"  required="true" minlength="64" maxlength="64"/>
+    </endpoint>
+    <endpoint path="/register">
+        <method>POST</method>
+        <param name="username" type="string" required="true" minlength="3" maxlength="20" regex="^[a-zA-Z][a-zA-Z0-9_]{3,20}$"/>
+        <param name="password" type="string" required="true" minlength="64" maxlength="64"/>
+    </endpoint>
+    <endpoint path="/logout">
+        <method>POST</method>
+    </endpoint>
+    <endpoint path="/sessioncheck">
+        <method>POST</method>
+    </endpoint>
+    <endpoint path="/download">
+        <method>POST</method>
+        <param name="timestamp" type="string" required="true"/>
+        <param name="type" type="string" required="true"/>
+    </endpoint>
+    <endpoint path="/upload">
+        <method>POST</method>
+        <param name="file" type="file" required="true"/>
+        <param name="metadata" type="string" required="false"/>
+    </endpoint>
+    <endpoint path="/search">
+        <method>POST</method>
+        <param name="type" type="string" required="true"/>
+    </endpoint>
+</validationRules>

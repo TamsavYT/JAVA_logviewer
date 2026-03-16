@@ -40,18 +40,14 @@ public class RouteProcessor {
             Object result;
             if (usesResponse) {
                 result = method.invoke(null, req, resp);
-                if (result == null) {
-                    return JsonUtil.response("Download initiated");
-                }
             } else {
                 result = method.invoke(null, req);
             }
 
             if (result instanceof JSONObject) {
                 return (JSONObject) result;
-            } else {
-                Logger.log("Handler did not return JSONObject for route: " + path);
-                return JsonUtil.error("Invalid response format");
+            }else {
+                return  (JSONObject) result;
             }
 
         } catch (InvocationTargetException e) {

@@ -15888,3 +15888,852 @@ java.time.format.DateTimeParseException: Text '2025-10-07T16:45:15.289324+0' cou
 [2026-01-06T15:32:12.936638567] Routes and validation rules loaded successfully.
 [2026-01-06T15:32:12.944260711] Initializing JsonValidationFilter...
 [2026-01-06T15:32:12.961615514] Validation rules loaded from DB: 5
+[2026-01-06T15:52:11.787652140] Application shutting down...
+[2026-01-06T15:52:14.138894050] Application startup: loading XML data into database...
+[2026-01-06T15:52:14.141990653] MySQL JDBC Driver loaded successfully.
+[2026-01-06T15:52:14.393967266] Routes populated successfully from XML.
+[2026-01-06T15:52:14.419994619] Validation rules loaded into database successfully.
+[2026-01-06T15:52:14.421954003] Routes and validation rules loaded successfully.
+[2026-01-06T15:52:14.429552295] Initializing JsonValidationFilter...
+[2026-01-06T15:52:14.449745405] Validation rules loaded from DB: 5
+[2026-01-06T16:01:14.951226658] Routes loaded from DB: 7
+[2026-01-06T16:01:14.960724308] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:01:14.960980866] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:15.000918521] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:15.001133460] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:30.715377303] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:30.715599153] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:35.642497320] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:04:35.642668722] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:16:16.929833888] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:16:16.930008800] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:16:17.101242830] message
+[2026-01-06T16:17:15.414465977] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:15.414587303] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:23.523049649] Found standard method: /logout -> com.App.Logout.Signout
+[2026-01-06T16:17:23.523411028] Processing route: /logout -> com.App.Logout.Signout
+[2026-01-06T16:17:23.526098797] Session terminated
+[2026-01-06T16:17:23.526416263] user logged out!
+[2026-01-06T16:17:23.537183993] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:23.537474730] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:23.537729452] Session not found
+[2026-01-06T16:17:30.500213896] Validating request: /login [POST]
+[2026-01-06T16:17:30.513166694] Found standard method: /login -> com.App.Login.Signin
+[2026-01-06T16:17:30.513545549] Processing route: /login -> com.App.Login.Signin
+[2026-01-06T16:17:30.514223252] Login request recieved
+[2026-01-06T16:17:30.539091793] statement prepared
+[2026-01-06T16:17:30.545326041] Session created
+[2026-01-06T16:17:30.549778455] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:30.549961069] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:33.759815993] Found standard method: /logout -> com.App.Logout.Signout
+[2026-01-06T16:17:33.760153606] Processing route: /logout -> com.App.Logout.Signout
+[2026-01-06T16:17:33.760419286] Session terminated
+[2026-01-06T16:17:33.760574237] user logged out!
+[2026-01-06T16:17:33.777253599] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:33.777463552] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:33.777592262] Session not found
+[2026-01-06T16:17:36.126325803] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.126435815] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.126500501] Session not found
+[2026-01-06T16:17:36.960931227] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.961406385] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.961691181] Session not found
+[2026-01-06T16:17:36.970651379] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.970787735] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:36.970920924] Session not found
+[2026-01-06T16:17:44.539789907] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:44.539961420] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:17:44.540092963] Session not found
+[2026-01-06T16:24:39.970293671] Validating request: /login [POST]
+[2026-01-06T16:24:39.971001042] Found standard method: /login -> com.App.Login.Signin
+[2026-01-06T16:24:39.971154984] Processing route: /login -> com.App.Login.Signin
+[2026-01-06T16:24:39.971293385] Login request recieved
+[2026-01-06T16:24:39.971669915] statement prepared
+[2026-01-06T16:24:39.981280144] Session created
+[2026-01-06T16:24:39.989648749] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:24:39.989862610] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:43:01.277216241] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:43:01.277546094] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:43:01.316238079] 20251006_162400-20260106_162400
+[2026-01-06T16:43:01.316410135] message
+[2026-01-06T16:43:22.150648640] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:43:22.150807271] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:43:22.186714263] 20251006_162400-20260106_162400
+[2026-01-06T16:43:22.187459231] pid
+[2026-01-06T16:43:28.270729319] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:43:28.271059797] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:43:28.280148693] 20251006_162400-20260106_162400
+[2026-01-06T16:43:28.280280856] pid
+[2026-01-06T16:43:36.240744529] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:43:36.240971343] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:43:36.307159618] 20251006_162400-20260106_162400
+[2026-01-06T16:43:36.307390630] message
+[2026-01-06T16:43:44.601524276] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:43:44.601624527] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:43:44.602529331] Download request: {"logType":"Eventlog","timestamp":"20251006_162400-20260106_162400"}
+[2026-01-06T16:43:46.949276262] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T16:43:46.949593177] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T16:43:46.965630283] 20251006_162400-20260106_162400
+[2026-01-06T16:43:46.965803283] message
+[2026-01-06T16:43:47.019726511] No logs found for timestamp: 20251006_162400-20260106_162400, type: Eventlog
+[2026-01-06T16:43:55.821833893] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:43:55.821950546] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:43:55.822079837] Download request: {"logType":"Eventlog","timestamp":"20251006_162400-20260106_162400"}
+[2026-01-06T16:43:56.475677806] No logs found for timestamp: 20251006_162400-20260106_162400, type: Eventlog
+[2026-01-06T16:51:27.225625617] Application shutting down...
+[2026-01-06T16:51:30.526701550] Application startup: loading XML data into database...
+[2026-01-06T16:51:30.529982413] MySQL JDBC Driver loaded successfully.
+[2026-01-06T16:51:30.818364059] Routes populated successfully from XML.
+[2026-01-06T16:51:30.890205913] Validation rules loaded into database successfully.
+[2026-01-06T16:51:30.895240728] Routes and validation rules loaded successfully.
+[2026-01-06T16:51:30.911168377] Initializing JsonValidationFilter...
+[2026-01-06T16:51:30.942916460] Validation rules loaded from DB: 5
+[2026-01-06T16:51:36.668467789] Routes loaded from DB: 7
+[2026-01-06T16:51:36.678556866] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:51:36.678788333] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:51:36.685820373] Download request: {"logType":"Eventlog","timestamp":"20251006_162400-20260106_162400"}
+[2026-01-06T16:51:40.671863285] No logs found for timestamp: 20251006_162400-20260106_162400, type: Eventlog
+[2026-01-06T16:52:58.767400230] Application shutting down...
+[2026-01-06T16:53:01.699080834] Application startup: loading XML data into database...
+[2026-01-06T16:53:01.702117706] MySQL JDBC Driver loaded successfully.
+[2026-01-06T16:53:01.937616958] Routes populated successfully from XML.
+[2026-01-06T16:53:01.968205805] Validation rules loaded into database successfully.
+[2026-01-06T16:53:01.970531942] Routes and validation rules loaded successfully.
+[2026-01-06T16:53:01.980197428] Initializing JsonValidationFilter...
+[2026-01-06T16:53:01.998404728] Validation rules loaded from DB: 5
+[2026-01-06T16:54:34.790753114] Application shutting down...
+[2026-01-06T16:54:37.701715307] Application startup: loading XML data into database...
+[2026-01-06T16:54:37.704973831] MySQL JDBC Driver loaded successfully.
+[2026-01-06T16:54:37.964521860] Routes populated successfully from XML.
+[2026-01-06T16:54:37.995168234] Validation rules loaded into database successfully.
+[2026-01-06T16:54:37.996755319] Routes and validation rules loaded successfully.
+[2026-01-06T16:54:38.008335852] Initializing JsonValidationFilter...
+[2026-01-06T16:54:38.026384161] Validation rules loaded from DB: 5
+[2026-01-06T16:55:02.008423681] Routes loaded from DB: 7
+[2026-01-06T16:55:02.018260053] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:55:02.018407031] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:55:02.022289490] Download request: {"logType":"Eventlog","timestamp":"20251006_162400-20260106_162400"}
+[2026-01-06T16:55:03.220058716] No logs found for timestamp: 20251006_162400-20260106_162400, type: Eventlog
+[2026-01-06T16:58:22.835130852] Application shutting down...
+[2026-01-06T16:58:25.849935805] Application startup: loading XML data into database...
+[2026-01-06T16:58:25.853306136] MySQL JDBC Driver loaded successfully.
+[2026-01-06T16:58:26.115795092] Routes populated successfully from XML.
+[2026-01-06T16:58:26.142532994] Validation rules loaded into database successfully.
+[2026-01-06T16:58:26.144377085] Routes and validation rules loaded successfully.
+[2026-01-06T16:58:26.152079600] Initializing JsonValidationFilter...
+[2026-01-06T16:58:26.172695213] Validation rules loaded from DB: 5
+[2026-01-06T16:58:31.649822600] Routes loaded from DB: 7
+[2026-01-06T16:58:31.659970367] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:58:31.660115616] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T16:58:31.664268985] Download request: {"logType":"Eventlog","timestamp":"20251006_162400-20260106_162400"}
+[2026-01-06T16:58:32.883488415] No logs found for timestamp: 20251006_162400-20260106_162400, type: Eventlog
+[2026-01-06T16:59:35.969288681] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T16:59:35.969478576] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:00:06.877914309] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T17:00:06.878025662] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T17:00:07.000980073] 20251006_165900-20251006_185900
+[2026-01-06T17:00:07.001504206] message
+[2026-01-06T17:00:08.475252873] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T17:00:08.475399550] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-06T17:00:08.475672384] Download request: {"logType":"Syslog","timestamp":"20251006_165900-20251006_185900"}
+[2026-01-06T17:00:09.921898630] Found 9 matching log files
+[2026-01-06T17:00:10.207818496] Added to ZIP: syslog_20251006_170000.log
+[2026-01-06T17:00:10.500772960] Added to ZIP: syslog_20251006_170200.log
+[2026-01-06T17:00:10.687167928] Added to ZIP: syslog_20251006_170500.log
+[2026-01-06T17:00:10.919855957] Added to ZIP: syslog_20251006_171000.log
+[2026-01-06T17:00:11.242833925] Added to ZIP: syslog_20251006_171500.log
+[2026-01-06T17:00:11.530802690] Added to ZIP: syslog_20251006_172000.log
+[2026-01-06T17:00:11.842257637] Added to ZIP: syslog_20251006_172500.log
+[2026-01-06T17:00:12.051174664] Added to ZIP: syslog_20251006_173000.log
+[2026-01-06T17:00:12.260718879] Added to ZIP: syslog_20251006_173200.log
+[2026-01-06T17:00:12.261309136] Successfully created ZIP with 9 files
+[2026-01-06T17:35:53.550298670] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:35:53.550471906] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:04.711268910] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:04.711442402] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:04.723456896] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:04.723620126] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:10.821764242] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:10.821870596] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:10.825622548] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:36:10.825776617] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:51:07.724443818] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:51:07.724611855] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:17.465127820] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:17.465252704] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:25.875089133] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:25.875294690] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:58.797010722] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:58.797170137] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:59.203533121] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:54:59.203783982] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:22.517363972] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:22.517474930] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:48.363093517] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:48.363347408] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:50.412760718] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T17:55:50.412904168] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T18:01:11.667126880] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T18:01:11.667281304] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-06T18:01:15.448666453] Found standard method: /search -> com.App.Searcher.search
+[2026-01-06T18:01:15.448830419] Processing route: /search -> com.App.Searcher.search
+[2026-01-06T18:01:15.468263633] message
+[2026-01-08T10:42:10.502367096] Found standard method: /logout -> com.App.Logout.Signout
+[2026-01-08T10:42:10.503243566] Processing route: /logout -> com.App.Logout.Signout
+[2026-01-08T10:42:10.568134477] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T10:42:10.569680934] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T10:42:10.572043189] Session not found
+[2026-01-08T10:43:22.985676811] Validating request: /login [POST]
+[2026-01-08T10:43:23.009798269] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T10:43:23.011319693] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T10:43:23.012574117] Login request recieved
+[2026-01-08T10:43:23.286784291] statement prepared
+[2026-01-08T10:43:23.348063730] Session created
+[2026-01-08T10:43:23.365593477] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T10:43:23.366243339] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T10:45:28.489807115] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T10:45:28.490675305] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T10:45:28.573972781] 20251006_000000-20251008_104400
+[2026-01-08T10:45:28.574364337] message
+[2026-01-08T10:45:36.946357187] Application shutting down...
+[2026-01-08T10:45:43.952765457] Application startup: loading XML data into database...
+[2026-01-08T10:45:43.961801292] MySQL JDBC Driver loaded successfully.
+[2026-01-08T10:45:44.639709227] Routes populated successfully from XML.
+[2026-01-08T10:45:44.793501065] Validation rules loaded into database successfully.
+[2026-01-08T10:45:44.799732759] Routes and validation rules loaded successfully.
+[2026-01-08T10:45:44.821517061] Initializing JsonValidationFilter...
+[2026-01-08T10:45:44.884760167] Validation rules loaded from DB: 5
+[2026-01-08T10:46:31.468251419] Routes loaded from DB: 7
+[2026-01-08T10:46:31.486398911] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T10:46:31.486685319] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T10:46:31.785235412] 20251006_000000-20251008_104400
+[2026-01-08T10:46:31.787272580] res
+[2026-01-08T10:49:08.326946310] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T10:49:08.329311754] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T10:49:08.335398575] Download request: {"logType":"Syslog","timestamp":"20251006_000000-20251008_104400"}
+[2026-01-08T10:49:10.743419708] Found 272 matching log files
+[2026-01-08T10:49:11.062320307] Added to ZIP: syslog_20251006_105000.log
+[2026-01-08T10:49:11.251539928] Added to ZIP: syslog_20251006_105300.log
+[2026-01-08T10:49:11.430568841] Added to ZIP: syslog_20251006_105500.log
+[2026-01-08T10:49:11.593626682] Added to ZIP: syslog_20251006_105800.log
+[2026-01-08T10:49:11.811236996] Added to ZIP: syslog_20251006_110000.log
+[2026-01-08T10:49:11.989808782] Added to ZIP: syslog_20251006_110200.log
+[2026-01-08T10:49:12.214191426] Added to ZIP: syslog_20251006_110300.log
+[2026-01-08T10:49:12.408481998] Added to ZIP: syslog_20251006_110500.log
+[2026-01-08T10:49:12.599833107] Added to ZIP: syslog_20251006_110800.log
+[2026-01-08T10:49:12.822302147] Added to ZIP: syslog_20251006_111000.log
+[2026-01-08T10:49:12.992754035] Added to ZIP: syslog_20251006_111400.log
+[2026-01-08T10:49:13.218506117] Added to ZIP: syslog_20251006_111500.log
+[2026-01-08T10:49:13.399364579] Added to ZIP: syslog_20251006_111700.log
+[2026-01-08T10:49:13.580543722] Added to ZIP: syslog_20251006_112000.log
+[2026-01-08T10:49:13.754983082] Added to ZIP: syslog_20251006_125800.log
+[2026-01-08T10:49:13.934788389] Added to ZIP: syslog_20251006_130000.log
+[2026-01-08T10:49:14.123524348] Added to ZIP: syslog_20251006_130500.log
+[2026-01-08T10:49:14.297565886] Added to ZIP: syslog_20251006_130600.log
+[2026-01-08T10:49:14.469451209] Added to ZIP: syslog_20251006_130900.log
+[2026-01-08T10:49:14.669346072] Added to ZIP: syslog_20251006_131000.log
+[2026-01-08T10:49:14.860317714] Added to ZIP: syslog_20251006_131100.log
+[2026-01-08T10:49:15.036400330] Added to ZIP: syslog_20251006_131200.log
+[2026-01-08T10:49:15.200690316] Added to ZIP: syslog_20251006_131500.log
+[2026-01-08T10:49:15.373909336] Added to ZIP: syslog_20251006_133600.log
+[2026-01-08T10:49:15.555776637] Added to ZIP: syslog_20251006_133700.log
+[2026-01-08T10:49:15.728535408] Added to ZIP: syslog_20251006_133900.log
+[2026-01-08T10:49:15.925147520] Added to ZIP: syslog_20251006_134000.log
+[2026-01-08T10:49:16.091016992] Added to ZIP: syslog_20251006_134500.log
+[2026-01-08T10:49:16.267944059] Added to ZIP: syslog_20251006_134700.log
+[2026-01-08T10:49:16.473351966] Added to ZIP: syslog_20251006_135000.log
+[2026-01-08T10:49:16.637523867] Added to ZIP: syslog_20251006_135400.log
+[2026-01-08T10:49:16.799148371] Added to ZIP: syslog_20251006_135500.log
+[2026-01-08T10:49:16.980667024] Added to ZIP: syslog_20251006_161700.log
+[2026-01-08T10:49:17.164302311] Added to ZIP: syslog_20251006_161800.log
+[2026-01-08T10:49:17.350561263] Added to ZIP: syslog_20251006_161900.log
+[2026-01-08T10:49:17.536854528] Added to ZIP: syslog_20251006_162000.log
+[2026-01-08T10:49:17.724285077] Added to ZIP: syslog_20251006_162100.log
+[2026-01-08T10:49:17.889673225] Added to ZIP: syslog_20251006_162500.log
+[2026-01-08T10:49:18.144841991] Added to ZIP: syslog_20251006_163000.log
+[2026-01-08T10:49:18.323838114] Added to ZIP: syslog_20251006_163200.log
+[2026-01-08T10:49:18.512961799] Added to ZIP: syslog_20251006_163500.log
+[2026-01-08T10:49:18.721129081] Added to ZIP: syslog_20251006_164000.log
+[2026-01-08T10:49:18.886429978] Added to ZIP: syslog_20251006_164200.log
+[2026-01-08T10:49:19.062566729] Added to ZIP: syslog_20251006_164300.log
+[2026-01-08T10:49:19.274450074] Added to ZIP: syslog_20251006_164500.log
+[2026-01-08T10:49:19.467460381] Added to ZIP: syslog_20251006_164700.log
+[2026-01-08T10:49:19.647444941] Added to ZIP: syslog_20251006_165000.log
+[2026-01-08T10:49:19.830819757] Added to ZIP: syslog_20251006_165500.log
+[2026-01-08T10:49:20.008987926] Added to ZIP: syslog_20251006_170000.log
+[2026-01-08T10:49:20.191294934] Added to ZIP: syslog_20251006_170200.log
+[2026-01-08T10:49:20.366800565] Added to ZIP: syslog_20251006_170500.log
+[2026-01-08T10:49:20.537968991] Added to ZIP: syslog_20251006_171000.log
+[2026-01-08T10:49:20.717298461] Added to ZIP: syslog_20251006_171500.log
+[2026-01-08T10:49:20.898716682] Added to ZIP: syslog_20251006_172000.log
+[2026-01-08T10:49:21.089815904] Added to ZIP: syslog_20251006_172500.log
+[2026-01-08T10:49:21.347862804] Added to ZIP: syslog_20251006_173000.log
+[2026-01-08T10:49:21.518050433] Added to ZIP: syslog_20251006_173200.log
+[2026-01-08T10:49:21.704719750] Added to ZIP: syslog_20251007_020000.log
+[2026-01-08T10:49:21.882516094] Added to ZIP: syslog_20251007_020500.log
+[2026-01-08T10:49:22.050099363] Added to ZIP: syslog_20251007_021000.log
+[2026-01-08T10:49:22.243401472] Added to ZIP: syslog_20251007_021200.log
+[2026-01-08T10:49:22.419467012] Added to ZIP: syslog_20251007_021500.log
+[2026-01-08T10:49:22.636450233] Added to ZIP: syslog_20251007_021600.log
+[2026-01-08T10:49:22.841919902] Added to ZIP: syslog_20251007_021700.log
+[2026-01-08T10:49:23.036984374] Added to ZIP: syslog_20251007_022000.log
+[2026-01-08T10:49:23.240466252] Added to ZIP: syslog_20251007_022100.log
+[2026-01-08T10:49:23.437214371] Added to ZIP: syslog_20251007_022500.log
+[2026-01-08T10:49:23.681684719] Added to ZIP: syslog_20251007_022700.log
+[2026-01-08T10:49:23.872736469] Added to ZIP: syslog_20251007_022900.log
+[2026-01-08T10:49:24.075045230] Added to ZIP: syslog_20251007_023000.log
+[2026-01-08T10:49:24.252982161] Added to ZIP: syslog_20251007_023500.log
+[2026-01-08T10:49:24.426327363] Added to ZIP: syslog_20251007_082000.log
+[2026-01-08T10:49:24.614229683] Added to ZIP: syslog_20251007_082500.log
+[2026-01-08T10:49:24.869176742] Added to ZIP: syslog_20251007_083000.log
+[2026-01-08T10:49:25.041943450] Added to ZIP: syslog_20251007_083300.log
+[2026-01-08T10:49:25.227869690] Added to ZIP: syslog_20251007_083500.log
+[2026-01-08T10:49:25.398511127] Added to ZIP: syslog_20251007_083900.log
+[2026-01-08T10:49:25.571786332] Added to ZIP: syslog_20251007_084000.log
+[2026-01-08T10:49:25.758401368] Added to ZIP: syslog_20251007_084200.log
+[2026-01-08T10:49:25.932399632] Added to ZIP: syslog_20251007_084400.log
+[2026-01-08T10:49:26.138943769] Added to ZIP: syslog_20251007_084500.log
+[2026-01-08T10:49:26.325525695] Added to ZIP: syslog_20251007_084700.log
+[2026-01-08T10:49:26.525451087] Added to ZIP: syslog_20251007_084800.log
+[2026-01-08T10:49:26.713779828] Added to ZIP: syslog_20251007_085000.log
+[2026-01-08T10:49:26.923243130] Added to ZIP: syslog_20251007_085100.log
+[2026-01-08T10:49:27.137667651] Added to ZIP: syslog_20251007_085200.log
+[2026-01-08T10:49:27.333447023] Added to ZIP: syslog_20251007_085400.log
+[2026-01-08T10:49:27.575360837] Added to ZIP: syslog_20251007_085500.log
+[2026-01-08T10:49:27.739977291] Added to ZIP: syslog_20251007_085700.log
+[2026-01-08T10:49:27.919304740] Added to ZIP: syslog_20251007_085800.log
+[2026-01-08T10:49:28.111187236] Added to ZIP: syslog_20251007_085900.log
+[2026-01-08T10:49:28.276440207] Added to ZIP: syslog_20251007_090000.log
+[2026-01-08T10:49:28.500561424] Added to ZIP: syslog_20251007_090200.log
+[2026-01-08T10:49:28.689238960] Added to ZIP: syslog_20251007_090300.log
+[2026-01-08T10:49:28.862530876] Added to ZIP: syslog_20251007_090400.log
+[2026-01-08T10:49:29.025126289] Added to ZIP: syslog_20251007_090500.log
+[2026-01-08T10:49:29.231463825] Added to ZIP: syslog_20251007_090600.log
+[2026-01-08T10:49:29.470810199] Added to ZIP: syslog_20251007_090700.log
+[2026-01-08T10:49:29.642660212] Added to ZIP: syslog_20251007_091000.log
+[2026-01-08T10:49:30.110766809] Added to ZIP: syslog_20251007_091500.log
+[2026-01-08T10:49:30.298925879] Added to ZIP: syslog_20251007_091800.log
+[2026-01-08T10:49:30.474569958] Added to ZIP: syslog_20251007_092000.log
+[2026-01-08T10:49:30.645977513] Added to ZIP: syslog_20251007_092500.log
+[2026-01-08T10:49:30.834705973] Added to ZIP: syslog_20251007_093000.log
+[2026-01-08T10:49:31.035229244] Added to ZIP: syslog_20251007_093300.log
+[2026-01-08T10:49:31.200771358] Added to ZIP: syslog_20251007_093500.log
+[2026-01-08T10:49:31.379017539] Added to ZIP: syslog_20251007_093600.log
+[2026-01-08T10:49:31.553792040] Added to ZIP: syslog_20251007_093700.log
+[2026-01-08T10:49:31.720046269] Added to ZIP: syslog_20251007_093900.log
+[2026-01-08T10:49:31.893291198] Added to ZIP: syslog_20251007_094000.log
+[2026-01-08T10:49:32.057939172] Added to ZIP: syslog_20251007_094100.log
+[2026-01-08T10:49:32.264680619] Added to ZIP: syslog_20251007_094500.log
+[2026-01-08T10:49:32.447765033] Added to ZIP: syslog_20251007_094700.log
+[2026-01-08T10:49:32.648667930] Added to ZIP: syslog_20251007_094800.log
+[2026-01-08T10:49:32.878296702] Added to ZIP: syslog_20251007_095000.log
+[2026-01-08T10:49:33.079998312] Added to ZIP: syslog_20251007_095500.log
+[2026-01-08T10:49:33.266755655] Added to ZIP: syslog_20251007_095700.log
+[2026-01-08T10:49:33.441650002] Added to ZIP: syslog_20251007_100000.log
+[2026-01-08T10:49:33.619289526] Added to ZIP: syslog_20251007_100300.log
+[2026-01-08T10:49:33.821157206] Added to ZIP: syslog_20251007_100400.log
+[2026-01-08T10:49:33.995924358] Added to ZIP: syslog_20251007_100500.log
+[2026-01-08T10:49:34.167532419] Added to ZIP: syslog_20251007_100700.log
+[2026-01-08T10:49:34.348072029] Added to ZIP: syslog_20251007_100900.log
+[2026-01-08T10:49:34.518317245] Added to ZIP: syslog_20251007_101000.log
+[2026-01-08T10:49:34.692207667] Added to ZIP: syslog_20251007_101200.log
+[2026-01-08T10:49:34.903725577] Added to ZIP: syslog_20251007_101400.log
+[2026-01-08T10:49:35.109662212] Added to ZIP: syslog_20251007_101500.log
+[2026-01-08T10:49:35.281596898] Added to ZIP: syslog_20251007_101600.log
+[2026-01-08T10:49:35.446467566] Added to ZIP: syslog_20251007_101800.log
+[2026-01-08T10:49:35.639864797] Added to ZIP: syslog_20251007_102000.log
+[2026-01-08T10:49:35.827273033] Added to ZIP: syslog_20251007_102100.log
+[2026-01-08T10:49:36.019177592] Added to ZIP: syslog_20251007_102400.log
+[2026-01-08T10:49:36.197905852] Added to ZIP: syslog_20251007_102500.log
+[2026-01-08T10:49:36.368894463] Added to ZIP: syslog_20251007_102800.log
+[2026-01-08T10:49:36.540093957] Added to ZIP: syslog_20251007_103000.log
+[2026-01-08T10:49:36.705516349] Added to ZIP: syslog_20251007_103300.log
+[2026-01-08T10:49:36.896168274] Added to ZIP: syslog_20251007_103400.log
+[2026-01-08T10:49:37.062336796] Added to ZIP: syslog_20251007_103500.log
+[2026-01-08T10:49:37.224386182] Added to ZIP: syslog_20251007_103600.log
+[2026-01-08T10:49:37.435169066] Added to ZIP: syslog_20251007_103800.log
+[2026-01-08T10:49:37.634607680] Added to ZIP: syslog_20251007_103900.log
+[2026-01-08T10:49:37.803182295] Added to ZIP: syslog_20251007_104000.log
+[2026-01-08T10:49:37.981599737] Added to ZIP: syslog_20251007_104100.log
+[2026-01-08T10:49:38.155031891] Added to ZIP: syslog_20251007_104200.log
+[2026-01-08T10:49:38.318523899] Added to ZIP: syslog_20251007_104500.log
+[2026-01-08T10:49:38.481633216] Added to ZIP: syslog_20251007_104700.log
+[2026-01-08T10:49:38.646692814] Added to ZIP: syslog_20251007_104800.log
+[2026-01-08T10:49:38.913318484] Added to ZIP: syslog_20251007_104900.log
+[2026-01-08T10:49:39.139532888] Added to ZIP: syslog_20251007_105000.log
+[2026-01-08T10:49:39.319070835] Added to ZIP: syslog_20251007_105500.log
+[2026-01-08T10:49:39.487708380] Added to ZIP: syslog_20251007_105600.log
+[2026-01-08T10:49:39.661133307] Added to ZIP: syslog_20251007_105800.log
+[2026-01-08T10:49:39.843084313] Added to ZIP: syslog_20251007_110000.log
+[2026-01-08T10:49:40.009248258] Added to ZIP: syslog_20251007_110100.log
+[2026-01-08T10:49:40.181811269] Added to ZIP: syslog_20251007_110200.log
+[2026-01-08T10:49:40.346407252] Added to ZIP: syslog_20251007_110300.log
+[2026-01-08T10:49:40.532584143] Added to ZIP: syslog_20251007_110500.log
+[2026-01-08T10:49:40.703140616] Added to ZIP: syslog_20251007_110700.log
+[2026-01-08T10:49:40.873020356] Added to ZIP: syslog_20251007_110900.log
+[2026-01-08T10:49:41.049473884] Added to ZIP: syslog_20251007_111000.log
+[2026-01-08T10:49:41.220668733] Added to ZIP: syslog_20251007_111100.log
+[2026-01-08T10:49:41.764994977] Added to ZIP: syslog_20251007_111300.log
+[2026-01-08T10:49:41.934913016] Added to ZIP: syslog_20251007_111500.log
+[2026-01-08T10:49:42.101753638] Added to ZIP: syslog_20251007_111700.log
+[2026-01-08T10:49:42.291842511] Added to ZIP: syslog_20251007_111800.log
+[2026-01-08T10:49:42.462909084] Added to ZIP: syslog_20251007_111900.log
+[2026-01-08T10:49:42.634735195] Added to ZIP: syslog_20251007_112000.log
+[2026-01-08T10:49:42.811345248] Added to ZIP: syslog_20251007_112400.log
+[2026-01-08T10:49:42.991894576] Added to ZIP: syslog_20251007_112500.log
+[2026-01-08T10:49:43.162108857] Added to ZIP: syslog_20251007_113000.log
+[2026-01-08T10:49:43.341001459] Added to ZIP: syslog_20251007_113300.log
+[2026-01-08T10:49:43.618775821] Added to ZIP: syslog_20251007_113400.log
+[2026-01-08T10:49:43.815772193] Added to ZIP: syslog_20251007_113500.log
+[2026-01-08T10:49:43.996602173] Added to ZIP: syslog_20251007_113800.log
+[2026-01-08T10:49:44.223858733] Added to ZIP: syslog_20251007_113900.log
+[2026-01-08T10:49:44.433636243] Added to ZIP: syslog_20251007_114000.log
+[2026-01-08T10:49:44.596735795] Added to ZIP: syslog_20251007_114200.log
+[2026-01-08T10:49:44.758368550] Added to ZIP: syslog_20251007_114400.log
+[2026-01-08T10:49:44.951820378] Added to ZIP: syslog_20251007_114500.log
+[2026-01-08T10:49:45.113946665] Added to ZIP: syslog_20251007_114700.log
+[2026-01-08T10:49:45.290717303] Added to ZIP: syslog_20251007_114800.log
+[2026-01-08T10:49:45.464065273] Added to ZIP: syslog_20251007_115000.log
+[2026-01-08T10:49:45.655012114] Added to ZIP: syslog_20251007_115500.log
+[2026-01-08T10:49:45.831582389] Added to ZIP: syslog_20251007_120000.log
+[2026-01-08T10:49:46.028826305] Added to ZIP: syslog_20251007_120300.log
+[2026-01-08T10:49:46.198297] Added to ZIP: syslog_20251007_120400.log
+[2026-01-08T10:49:46.370299149] Added to ZIP: syslog_20251007_120500.log
+[2026-01-08T10:49:46.590039874] Added to ZIP: syslog_20251007_120700.log
+[2026-01-08T10:49:46.754796808] Added to ZIP: syslog_20251007_121000.log
+[2026-01-08T10:49:46.959510736] Added to ZIP: syslog_20251007_121300.log
+[2026-01-08T10:49:47.146492287] Added to ZIP: syslog_20251007_121500.log
+[2026-01-08T10:49:47.337722619] Added to ZIP: syslog_20251007_121600.log
+[2026-01-08T10:49:47.576282843] Added to ZIP: syslog_20251007_121700.log
+[2026-01-08T10:49:47.770019415] Added to ZIP: syslog_20251007_121800.log
+[2026-01-08T10:49:47.962169837] Added to ZIP: syslog_20251007_121900.log
+[2026-01-08T10:49:48.122104712] Added to ZIP: syslog_20251007_122000.log
+[2026-01-08T10:49:48.294016627] Added to ZIP: syslog_20251007_122500.log
+[2026-01-08T10:49:48.468728450] Added to ZIP: syslog_20251007_122700.log
+[2026-01-08T10:49:48.644314673] Added to ZIP: syslog_20251007_122900.log
+[2026-01-08T10:49:57.259789589] Added to ZIP: syslog_20251007_123000.log
+[2026-01-08T10:49:57.417364877] Added to ZIP: syslog_20251007_123300.log
+[2026-01-08T10:49:57.603706411] Added to ZIP: syslog_20251007_123500.log
+[2026-01-08T10:49:57.763874678] Added to ZIP: syslog_20251007_123900.log
+[2026-01-08T10:49:57.928134463] Added to ZIP: syslog_20251007_124000.log
+[2026-01-08T10:49:58.114789246] Added to ZIP: syslog_20251007_124100.log
+[2026-01-08T10:49:58.287827154] Added to ZIP: syslog_20251007_124400.log
+[2026-01-08T10:49:58.460622679] Added to ZIP: syslog_20251007_124500.log
+[2026-01-08T10:49:58.666079829] Added to ZIP: syslog_20251007_124700.log
+[2026-01-08T10:49:58.865804024] Added to ZIP: syslog_20251007_124800.log
+[2026-01-08T10:49:59.037446410] Added to ZIP: syslog_20251007_125000.log
+[2026-01-08T10:49:59.220628081] Added to ZIP: syslog_20251007_125500.log
+[2026-01-08T10:49:59.420643775] Added to ZIP: syslog_20251007_130000.log
+[2026-01-08T10:49:59.594433041] Added to ZIP: syslog_20251007_130300.log
+[2026-01-08T10:49:59.762848716] Added to ZIP: syslog_20251007_130500.log
+[2026-01-08T10:49:59.936196781] Added to ZIP: syslog_20251007_130700.log
+[2026-01-08T10:50:00.129519789] Added to ZIP: syslog_20251007_130800.log
+[2026-01-08T10:50:00.317833039] Added to ZIP: syslog_20251007_131000.log
+[2026-01-08T10:50:00.510154502] Added to ZIP: syslog_20251007_131100.log
+[2026-01-08T10:50:00.680757415] Added to ZIP: syslog_20251007_133000.log
+[2026-01-08T10:50:00.853490436] Added to ZIP: syslog_20251007_133500.log
+[2026-01-08T10:50:01.037391714] Added to ZIP: syslog_20251008_052400.log
+[2026-01-08T10:50:01.213827624] Added to ZIP: syslog_20251008_052500.log
+[2026-01-08T10:50:01.378975817] Added to ZIP: syslog_20251008_053000.log
+[2026-01-08T10:50:01.547878171] Added to ZIP: syslog_20251008_053200.log
+[2026-01-08T10:50:01.718726501] Added to ZIP: syslog_20251008_053300.log
+[2026-01-08T10:50:01.881861727] Added to ZIP: syslog_20251008_053400.log
+[2026-01-08T10:50:02.078693762] Added to ZIP: syslog_20251008_053500.log
+[2026-01-08T10:50:02.293000706] Added to ZIP: syslog_20251008_053600.log
+[2026-01-08T10:50:02.489306802] Added to ZIP: syslog_20251008_053700.log
+[2026-01-08T10:50:02.684311565] Added to ZIP: syslog_20251008_054000.log
+[2026-01-08T10:50:02.870150047] Added to ZIP: syslog_20251008_054500.log
+[2026-01-08T10:50:03.061011993] Added to ZIP: syslog_20251008_054700.log
+[2026-01-08T10:50:03.251679363] Added to ZIP: syslog_20251008_055000.log
+[2026-01-08T10:50:03.779487871] Added to ZIP: syslog_20251008_055100.log
+[2026-01-08T10:50:03.954015506] Added to ZIP: syslog_20251008_055500.log
+[2026-01-08T10:50:04.130472902] Added to ZIP: syslog_20251008_060000.log
+[2026-01-08T10:50:04.295815650] Added to ZIP: syslog_20251008_060100.log
+[2026-01-08T10:50:04.497349654] Added to ZIP: syslog_20251008_060200.log
+[2026-01-08T10:50:04.684338300] Added to ZIP: syslog_20251008_060300.log
+[2026-01-08T10:50:04.865284706] Added to ZIP: syslog_20251008_060500.log
+[2026-01-08T10:50:05.029344016] Added to ZIP: syslog_20251008_060600.log
+[2026-01-08T10:50:05.198788361] Added to ZIP: syslog_20251008_061000.log
+[2026-01-08T10:50:05.438063240] Added to ZIP: syslog_20251008_061400.log
+[2026-01-08T10:50:05.626649854] Added to ZIP: syslog_20251008_061500.log
+[2026-01-08T10:50:05.804529533] Added to ZIP: syslog_20251008_062000.log
+[2026-01-08T10:50:05.978148165] Added to ZIP: syslog_20251008_062100.log
+[2026-01-08T10:50:06.162499291] Added to ZIP: syslog_20251008_062500.log
+[2026-01-08T10:50:06.338732264] Added to ZIP: syslog_20251008_063000.log
+[2026-01-08T10:50:06.589629561] Added to ZIP: syslog_20251008_063300.log
+[2026-01-08T10:50:07.127809112] Added to ZIP: syslog_20251008_063400.log
+[2026-01-08T10:50:07.321413531] Added to ZIP: syslog_20251008_063500.log
+[2026-01-08T10:50:07.494464341] Added to ZIP: syslog_20251008_063600.log
+[2026-01-08T10:50:07.657325619] Added to ZIP: syslog_20251008_063700.log
+[2026-01-08T10:50:07.833001996] Added to ZIP: syslog_20251008_064000.log
+[2026-01-08T10:50:09.014311744] Added to ZIP: syslog_20251008_064200.log
+[2026-01-08T10:50:09.223226088] Added to ZIP: syslog_20251008_064500.log
+[2026-01-08T10:50:09.419001390] Added to ZIP: syslog_20251008_064700.log
+[2026-01-08T10:50:09.596046801] Added to ZIP: syslog_20251008_064900.log
+[2026-01-08T10:50:09.760192013] Added to ZIP: syslog_20251008_065000.log
+[2026-01-08T10:50:09.966761420] Added to ZIP: syslog_20251008_065100.log
+[2026-01-08T10:50:10.509905299] Added to ZIP: syslog_20251008_065500.log
+[2026-01-08T10:50:10.711134556] Added to ZIP: syslog_20251008_070000.log
+[2026-01-08T10:50:10.951545121] Added to ZIP: syslog_20251008_070100.log
+[2026-01-08T10:50:11.162258110] Added to ZIP: syslog_20251008_070500.log
+[2026-01-08T10:50:11.332662587] Added to ZIP: syslog_20251008_070600.log
+[2026-01-08T10:50:11.499133974] Added to ZIP: syslog_20251008_070900.log
+[2026-01-08T10:50:11.670314277] Added to ZIP: syslog_20251008_071000.log
+[2026-01-08T10:50:11.844007454] Added to ZIP: syslog_20251008_071500.log
+[2026-01-08T10:50:12.072294448] Added to ZIP: syslog_20251008_072000.log
+[2026-01-08T10:50:12.239460330] Added to ZIP: syslog_20251008_072100.log
+[2026-01-08T10:50:12.479749062] Added to ZIP: syslog_20251008_072500.log
+[2026-01-08T10:50:12.659053459] Added to ZIP: syslog_20251008_073000.log
+[2026-01-08T10:50:12.660640727] Successfully created ZIP with 272 files
+[2026-01-08T10:52:22.364087931] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T10:52:22.364647683] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T10:52:22.365866756] Download request: {"logType":"Syslog","timestamp":"20250901_000000-20250925_104400"}
+[2026-01-08T10:52:23.340699172] No logs found for timestamp: 20250901_000000-20250925_104400, type: Syslog
+[2026-01-08T12:47:55.612637234] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T12:47:55.620193170] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T12:59:23.056315265] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T12:59:23.057356531] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:00:29.702098710] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:00:29.702621536] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:00:39.689601457] Found standard method: /logout -> com.App.Logout.Signout
+[2026-01-08T13:00:39.689779875] Processing route: /logout -> com.App.Logout.Signout
+[2026-01-08T13:00:39.720391203] Session terminated
+[2026-01-08T13:00:39.721058758] user logged out!
+[2026-01-08T13:00:39.736084790] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:00:39.736684540] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:00:39.736961104] Session not found
+[2026-01-08T13:05:36.039031229] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:05:36.039357770] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:05:36.039662450] Session not found
+[2026-01-08T13:05:38.064086527] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:05:38.064392010] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:05:38.064593892] Session not found
+[2026-01-08T13:07:06.284407354] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:06.284938926] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:06.285243842] Session not found
+[2026-01-08T13:07:07.953412140] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:07.953524272] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:07.953724814] Session not found
+[2026-01-08T13:07:28.433578620] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:28.433809160] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:07:28.434102255] Session not found
+[2026-01-08T13:11:35.782829124] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:11:35.783136272] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:11:35.783343700] Session not found
+[2026-01-08T13:11:55.521090976] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:11:55.521334128] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:11:55.521469854] Session not found
+[2026-01-08T13:12:08.500980914] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:12:08.501509148] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:12:08.501722129] Session not found
+[2026-01-08T13:12:21.510023393] Validating request: /login [POST]
+[2026-01-08T13:12:21.524122207] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:12:21.524417543] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:12:21.525046093] Login request recieved
+[2026-01-08T13:12:21.737388343] statement prepared
+[2026-01-08T13:12:35.979357589] Validating request: /login [POST]
+[2026-01-08T13:12:35.980178406] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:12:35.980354268] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:12:35.980406233] Login request recieved
+[2026-01-08T13:12:35.981321672] statement prepared
+[2026-01-08T13:12:42.729744049] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:12:42.729967764] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:12:42.730139242] Session not found
+[2026-01-08T13:14:18.791508622] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:14:18.791794783] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:14:18.792123578] Session not found
+[2026-01-08T13:14:19.026773522] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:14:19.027020196] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:14:19.027340644] Session not found
+[2026-01-08T13:14:28.126461072] Validating request: /login [POST]
+[2026-01-08T13:14:28.127017096] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:14:28.127064870] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:14:28.127224621] Login request recieved
+[2026-01-08T13:14:28.127735414] statement prepared
+[2026-01-08T13:15:22.972698] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:15:22.973258932] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:15:22.973504669] Session not found
+[2026-01-08T13:15:30.671201472] Validating request: /login [POST]
+[2026-01-08T13:15:30.672094396] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:15:30.672184172] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:15:30.672363739] Login request recieved
+[2026-01-08T13:15:30.672669103] statement prepared
+[2026-01-08T13:15:56.728299121] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:15:56.728702074] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:15:56.728810861] Session not found
+[2026-01-08T13:16:03.177817604] Validating request: /login [POST]
+[2026-01-08T13:16:03.179794272] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:16:03.180030676] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:16:03.180139747] Login request recieved
+[2026-01-08T13:16:03.180532694] statement prepared
+[2026-01-08T13:16:22.647157799] Validating request: /login [POST]
+[2026-01-08T13:16:22.647713368] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:16:22.647944549] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:16:22.648059815] Login request recieved
+[2026-01-08T13:16:22.648518247] statement prepared
+[2026-01-08T13:16:25.211073926] Validating request: /login [POST]
+[2026-01-08T13:16:25.212336536] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:16:25.212855295] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:16:25.213287944] Login request recieved
+[2026-01-08T13:16:25.213889473] statement prepared
+[2026-01-08T13:16:46.314111283] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:16:46.314394313] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:16:46.314657697] Session not found
+[2026-01-08T13:16:53.158183617] Validating request: /login [POST]
+[2026-01-08T13:16:53.160934847] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:16:53.161270243] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:16:53.164100188] Login request recieved
+[2026-01-08T13:16:53.167518889] statement prepared
+[2026-01-08T13:17:48.404586922] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:17:48.405058598] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:17:48.406859818] Session not found
+[2026-01-08T13:18:52.765083196] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:18:52.765394508] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:18:52.765892416] Session not found
+[2026-01-08T13:19:06.825851792] Validating request: /login [POST]
+[2026-01-08T13:19:06.826658205] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:19:06.826872494] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:19:06.827596530] Login request recieved
+[2026-01-08T13:19:06.828670063] statement prepared
+[2026-01-08T13:19:50.409726624] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:19:50.409994620] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:19:50.410128375] Session not found
+[2026-01-08T13:20:09.643220489] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:09.643543669] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:09.643898077] Session not found
+[2026-01-08T13:20:28.422322864] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:28.422610125] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:28.422817849] Session not found
+[2026-01-08T13:20:28.653116558] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:28.653355759] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:20:28.653864034] Session not found
+[2026-01-08T13:20:35.991035313] Validating request: /login [POST]
+[2026-01-08T13:20:35.992828465] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:20:35.993269432] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:20:35.994028708] Login request recieved
+[2026-01-08T13:20:35.995046629] statement prepared
+[2026-01-08T13:22:12.772649565] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:22:12.772828845] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:22:12.773614531] Session not found
+[2026-01-08T13:22:16.222482310] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:22:16.222609919] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:22:16.222813592] Session not found
+[2026-01-08T13:25:17.746024475] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:17.747921606] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:17.748734859] Session not found
+[2026-01-08T13:25:32.519976473] Validating request: /login [POST]
+[2026-01-08T13:25:32.523882550] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:25:32.524929479] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:25:32.525120259] Login request recieved
+[2026-01-08T13:25:32.527223427] statement prepared
+[2026-01-08T13:25:48.606787353] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:48.607054856] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:48.607223439] Session not found
+[2026-01-08T13:25:53.724027558] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:53.724284779] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:25:53.724795748] Session not found
+[2026-01-08T13:26:38.564031946] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:26:38.564275464] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:26:38.564395710] Session not found
+[2026-01-08T13:26:58.339833034] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:26:58.340228162] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:26:58.341850446] Session not found
+[2026-01-08T13:27:07.872096181] Validating request: /login [POST]
+[2026-01-08T13:27:07.872748547] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:27:07.873019672] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:27:07.873305496] Login request recieved
+[2026-01-08T13:27:07.873831351] statement prepared
+[2026-01-08T13:29:26.738677062] Validating request: /login [POST]
+[2026-01-08T13:29:26.739226192] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:29:26.739385109] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:29:26.740534311] Login request recieved
+[2026-01-08T13:29:26.741163516] statement prepared
+[2026-01-08T13:29:42.451363274] Validating request: /login [POST]
+[2026-01-08T13:29:42.452112669] Found standard method: /login -> com.App.Login.Signin
+[2026-01-08T13:29:42.452254982] Processing route: /login -> com.App.Login.Signin
+[2026-01-08T13:29:42.452342204] Login request recieved
+[2026-01-08T13:29:42.453168419] statement prepared
+[2026-01-08T13:29:42.513161326] Session created
+[2026-01-08T13:29:42.525168300] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:29:42.525632835] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:30:28.168092560] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T13:30:28.168355638] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T13:30:28.292999109] message
+[2026-01-08T13:30:30.895866423] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T13:30:30.896213680] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T13:30:30.920884556] message
+[2026-01-08T13:30:34.795745113] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T13:30:34.797249145] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T13:30:34.867325202] message
+[2026-01-08T13:31:49.278957359] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:31:49.279310741] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:31:54.509098454] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:31:54.509401246] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:31:58.583450487] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:31:58.583613319] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:32:07.389787535] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:32:07.390073359] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:32:07.390876676] Download request: {"logType":"Syslog","timestamp":"20260107_133100-20260108_133100"}
+[2026-01-08T13:32:08.516305934] No logs found for timestamp: 20260107_133100-20260108_133100, type: Syslog
+[2026-01-08T13:32:10.397666134] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:32:10.399361659] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:32:10.401169345] Download request: {"logType":"Syslog","timestamp":"20260107_133100-20260108_133100"}
+[2026-01-08T13:32:10.692058100] No logs found for timestamp: 20260107_133100-20260108_133100, type: Syslog
+[2026-01-08T13:33:59.290935522] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:33:59.291305780] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:34:07.496568299] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:34:07.496778572] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:34:07.497212627] Download request: {"logType":"Syslog","timestamp":"20260107_133300-20260108_133300"}
+[2026-01-08T13:34:08.847551397] No logs found for timestamp: 20260107_133300-20260108_133300, type: Syslog
+[2026-01-08T13:34:13.844636113] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:34:13.845152297] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:34:13.846942798] Download request: {"logType":"Syslog","timestamp":"20260107_133300-20260108_133300"}
+[2026-01-08T13:34:14.380741130] No logs found for timestamp: 20260107_133300-20260108_133300, type: Syslog
+[2026-01-08T13:34:57.548166950] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:34:57.548253666] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:03.390250148] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:03.390324377] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:03.390480937] Download request: {"logType":"Syslog","timestamp":"20260107_133400-20260108_133400"}
+[2026-01-08T13:35:04.479186123] No logs found for timestamp: 20260107_133400-20260108_133400, type: Syslog
+[2026-01-08T13:35:16.630760207] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:16.631539611] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:24.702236772] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:24.702367205] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:24.702601476] Download request: {"logType":"Syslog","timestamp":"20251209_000000-20260108_133500"}
+[2026-01-08T13:35:25.725266553] No logs found for timestamp: 20251209_000000-20260108_133500, type: Syslog
+[2026-01-08T13:35:27.466543244] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:27.466656373] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T13:35:27.466860257] Download request: {"logType":"Syslog","timestamp":"20251209_000000-20260108_133500"}
+[2026-01-08T13:35:27.885768614] No logs found for timestamp: 20251209_000000-20260108_133500, type: Syslog
+[2026-01-08T13:35:49.388079479] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:49.388228707] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:49.792339973] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:49.792623038] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T13:35:54.875871324] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T13:35:54.875978681] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T13:35:54.892047510] 20260107_133500-20260108_133500
+[2026-01-08T13:35:54.892176088] message
+[2026-01-08T14:27:44.553915777] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T14:27:44.554048800] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T14:27:44.563828519] 20260107_133500-20260108_133500
+[2026-01-08T14:27:44.564105268] message
+[2026-01-08T14:27:46.172987560] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:46.173137268] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:46.173531968] Download request: {"logType":"Syslog","timestamp":"20260107_133500-20260108_133500"}
+[2026-01-08T14:27:46.958078216] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:46.958195905] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:46.958498822] Download request: {"logType":"Syslog","timestamp":"20260107_133500-20260108_133500"}
+[2026-01-08T14:27:50.235518208] No logs found for timestamp: 20260107_133500-20260108_133500, type: Syslog
+[2026-01-08T14:27:50.381521420] No logs found for timestamp: 20260107_133500-20260108_133500, type: Syslog
+[2026-01-08T14:27:53.823815130] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T14:27:53.824022740] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T14:27:53.834412498] 20260107_133500-20260108_133500
+[2026-01-08T14:27:53.834535725] message
+[2026-01-08T14:27:55.559956062] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:55.560070232] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:27:55.560287510] Download request: {"logType":"Syslog","timestamp":"20260107_133500-20260108_133500"}
+[2026-01-08T14:27:55.946816281] No logs found for timestamp: 20260107_133500-20260108_133500, type: Syslog
+[2026-01-08T14:28:08.308689422] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:28:08.308832976] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:28:09.670815802] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T14:28:09.670938116] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T14:28:09.685329661] message
+[2026-01-08T14:28:18.468278203] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:28:18.468354499] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:28:18.468478236] Download request: {"logType":"Syslog","timestamp":"20260107_142800-20260108_142800"}
+[2026-01-08T14:28:19.285881684] No logs found for timestamp: 20260107_142800-20260108_142800, type: Syslog
+[2026-01-08T14:28:30.594276618] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:28:30.594584543] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:28:30.595099004] Download request: {"logType":"Syslog","timestamp":"20260107_142800-20260108_142800"}
+[2026-01-08T14:28:31.986164730] No logs found for timestamp: 20260107_142800-20260108_142800, type: Syslog
+[2026-01-08T14:29:10.680658518] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:10.680775781] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:23.384172906] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:23.384470903] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:34.350414696] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:29:34.350599232] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:29:34.350829630] Download request: {"logType":"Syslog","timestamp":"20260107_142900-20260108_142900"}
+[2026-01-08T14:29:36.057069739] No logs found for timestamp: 20260107_142900-20260108_142900, type: Syslog
+[2026-01-08T14:29:55.226867897] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:55.226948844] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:29:59.250922459] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:29:59.251021281] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:29:59.251199427] Download request: {"logType":"Syslog","timestamp":"20260107_142900-20260108_142900"}
+[2026-01-08T14:30:00.436552196] No logs found for timestamp: 20260107_142900-20260108_142900, type: Syslog
+[2026-01-08T14:32:31.661508944] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:32:31.661948502] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:32:36.859206251] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:32:36.859344877] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:32:48.584066613] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:32:48.584262021] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:32:48.584674673] Download request: {"logType":"Syslog","timestamp":"20260107_143200-20260108_143200"}
+[2026-01-08T14:32:50.149246026] No logs found for timestamp: 20260107_143200-20260108_143200, type: Syslog
+[2026-01-08T14:32:59.819642174] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:32:59.819754379] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:32:59.819987839] Download request: {"logType":"Syslog","timestamp":"20260107_143200-20260108_143200"}
+[2026-01-08T14:33:01.301966272] No logs found for timestamp: 20260107_143200-20260108_143200, type: Syslog
+[2026-01-08T14:33:32.823226951] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:33:32.823372086] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:33:40.445902432] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:33:40.446132716] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:33:40.446625838] Download request: {"logType":"Syslog","timestamp":"20260107_143300-20260108_143300"}
+[2026-01-08T14:33:41.817721061] No logs found for timestamp: 20260107_143300-20260108_143300, type: Syslog
+[2026-01-08T14:37:35.824650202] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:37:35.827506807] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:38:06.408162134] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:38:06.408230937] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:38:20.569744928] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:38:20.569805853] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:38:20.570583574] Download request: {"logType":"Syslog","timestamp":"20260107_143800-20260108_143800"}
+[2026-01-08T14:38:22.060487373] No logs found for timestamp: 20260107_143800-20260108_143800, type: Syslog
+[2026-01-08T14:40:49.974886768] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:40:49.975205736] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:41:13.819094981] Found standard method: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:41:13.819425922] Processing route: /sessioncheck -> com.App.SessionCheck.Check
+[2026-01-08T14:42:10.179125574] Application shutting down...
+[2026-01-08T14:42:14.269176044] Application startup: loading XML data into database...
+[2026-01-08T14:42:14.272580175] MySQL JDBC Driver loaded successfully.
+[2026-01-08T14:42:14.643951025] Routes populated successfully from XML.
+[2026-01-08T14:42:14.674115141] Validation rules loaded into database successfully.
+[2026-01-08T14:42:14.675741335] Routes and validation rules loaded successfully.
+[2026-01-08T14:42:14.683489453] Initializing JsonValidationFilter...
+[2026-01-08T14:42:14.705555564] Validation rules loaded from DB: 5
+[2026-01-08T14:42:21.911552697] Routes loaded from DB: 7
+[2026-01-08T14:42:21.920568730] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:42:21.920791941] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:42:21.925450290] Download request: {"logType":"Syslog","timestamp":"20260107_144100-20260108_144100"}
+[2026-01-08T14:42:23.593427297] No logs found for timestamp: 20260107_144100-20260108_144100, type: Syslog
+[2026-01-08T14:42:23.593621864] Handler did not return JSONObject for route: /download
+[2026-01-08T14:44:10.561994097] Application shutting down...
+[2026-01-08T14:45:05.868943186] Application startup: loading XML data into database...
+[2026-01-08T14:45:05.872221922] MySQL JDBC Driver loaded successfully.
+[2026-01-08T14:45:06.106935164] Routes populated successfully from XML.
+[2026-01-08T14:45:06.145847334] Validation rules loaded into database successfully.
+[2026-01-08T14:45:06.148162294] Routes and validation rules loaded successfully.
+[2026-01-08T14:45:06.158198815] Initializing JsonValidationFilter...
+[2026-01-08T14:45:06.178187876] Validation rules loaded from DB: 5
+[2026-01-08T14:45:08.039718001] Routes loaded from DB: 7
+[2026-01-08T14:45:08.048803125] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:45:08.049028513] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:45:08.054275179] Download request: {"logType":"Syslog","timestamp":"20260107_144100-20260108_144100"}
+[2026-01-08T14:45:09.771799697] No logs found for timestamp: 20260107_144100-20260108_144100, type: Syslog
+[2026-01-08T14:45:36.248761736] Found standard method: /search -> com.App.Searcher.search
+[2026-01-08T14:45:36.248879348] Processing route: /search -> com.App.Searcher.search
+[2026-01-08T14:45:36.373747871] 20251006_144100-20251006_164100
+[2026-01-08T14:45:36.374242195] message
+[2026-01-08T14:45:38.312968838] Found streaming method: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:45:38.313266193] Processing route: /download -> com.App.Downloader.downloadLogs
+[2026-01-08T14:45:38.313924438] Download request: {"logType":"Syslog","timestamp":"20251006_144100-20251006_164100"}
+[2026-01-08T14:45:40.263036078] Found 10 matching log files
+[2026-01-08T14:45:40.646790061] Added to ZIP: syslog_20251006_161700.log
+[2026-01-08T14:45:40.983198700] Added to ZIP: syslog_20251006_161800.log
+[2026-01-08T14:45:41.277585826] Added to ZIP: syslog_20251006_161900.log
+[2026-01-08T14:45:41.550458226] Added to ZIP: syslog_20251006_162000.log
+[2026-01-08T14:45:41.846736200] Added to ZIP: syslog_20251006_162100.log
+[2026-01-08T14:45:42.138693273] Added to ZIP: syslog_20251006_162500.log
+[2026-01-08T14:45:42.507299513] Added to ZIP: syslog_20251006_163000.log
+[2026-01-08T14:45:42.814904076] Added to ZIP: syslog_20251006_163200.log
+[2026-01-08T14:45:43.148883319] Added to ZIP: syslog_20251006_163500.log
+[2026-01-08T14:45:43.416410834] Added to ZIP: syslog_20251006_164000.log
+[2026-01-08T14:45:43.417111426] Successfully created ZIP with 10 files
+[2026-01-08T16:31:50.860012044] Application shutting down...

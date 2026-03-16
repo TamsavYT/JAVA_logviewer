@@ -1,5 +1,6 @@
 package com.DownloadHandler;
 
+import com.AppUtils.JsonUtil;
 import com.Logger.Logger;
 import com.S3Client.S3ClientSingleton;
 import org.json.JSONArray;
@@ -37,7 +38,7 @@ public class S3Downloader {
             if (timestamp == null || !timestamp.contains("-")) {
                 response.setStatus(HttpServletResponse.SC_BAD_REQUEST);
                 response.setContentType("application/json");
-                response.getWriter().write("{\"status\":\"error\",\"message\":\"Timestamp must be FROM-TO\"}");
+                response.getWriter().write(JsonUtil.error("Timestamp must be FROM-TO").toString());
                 return;
             }
 
@@ -51,7 +52,7 @@ public class S3Downloader {
                 response.setStatus(HttpServletResponse.SC_NOT_FOUND);
                 response.setContentType("application/json");
                 response.getWriter()
-                        .write("{\"status\":\"error\",\"message\":\"No logs found for the specified time range\"}");
+                        .write(JsonUtil.error("no logs are found in this specific timestamp").toString());
                 Logger.log("No logs found for timestamp: " + timestamp + ", type: " + type);
                 return;
             }

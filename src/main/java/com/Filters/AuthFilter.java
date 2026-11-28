@@ -12,7 +12,7 @@ import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 import java.io.IOException;
 
-@WebFilter(urlPatterns = {"/ownload"})
+@WebFilter(urlPatterns = {"/download"})
 public class AuthFilter implements Filter {
 
     @Override
